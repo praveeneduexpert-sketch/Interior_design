@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Aura Luxe Interiors | Bespoke Design Consultation</title>
+  <meta name="description" content="Initiate your interior design transformation. Contact Aura Luxe Interiors for bespoke villa, penthouse, and commercial project curations worldwide.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Premium Sticky Header -->
+  <header id="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        AURA LUXE
+        <span>Interiors</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-menu" id="header-nav-menu">
+          <li><a href="index.html" class="nav-link" id="nav-home">Home</a></li>
+          <li><a href="about.html" class="nav-link" id="nav-about">About Us</a></li>
+          <li><a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      
+      <button class="hamburger" id="nav-hamburger-toggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Contact Hero Section -->
+  <section class="contact-hero" id="contact-main-section">
+    <span class="section-tag">Spatial Commissioning</span>
+    <h1 class="section-title" id="contact-main-heading">Let's craft your <i>sanctuary</i></h1>
+    
+    <div class="contact-layout">
+      <!-- Contact Details Side -->
+      <div class="contact-info-list" id="contact-details-container">
+        <div class="contact-info-item" id="info-inquiries">
+          <h3>General Inquiries</h3>
+          <p>For custom villa architecture, high-end commercial concepts, and furniture curation programs globally.</p>
+          <p style="margin-top: 0.5rem;"><a href="mailto:studio@auraluxe.com" class="text-gold">studio@auraluxe.com</a></p>
+        </div>
+
+        <div class="contact-info-item" id="info-telephone">
+          <h3>Telephone Contacts</h3>
+          <p>Milan Atelier: <a href="tel:+390289432810" class="text-gold">+39 02 8943 2810</a></p>
+          <p>London Office: <a href="tel:+442079460192" class="text-gold">+44 20 7946 0192</a></p>
+        </div>
+
+        <div class="contact-info-item" id="info-hours">
+          <h3>Studio Availability</h3>
+          <p>Monday — Friday: 09:00 - 18:30 CET</p>
+          <p>Saturday: By prior private appointment only</p>
+        </div>
+      </div>
+      
+      <!-- Bespoke Consultation Form Side -->
+      <div class="contact-form-box" id="contact-form-container">
+        <h3>Space Consultation</h3>
+        <p>Introduce us to your architectural goals. Our leading creative design directors will review your submittal.</p>
+        
+        <form id="consultation-form">
+          <div class="form-group">
+            <label for="form-name" class="form-label">Full Name *</label>
+            <input type="text" id="form-name" class="form-input" placeholder="e.g. Eleanor Vance" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-email" class="form-label">Email Address *</label>
+            <input type="email" id="form-email" class="form-input" placeholder="e.g. eleanor@domain.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-project" class="form-label">Project Curation Type</label>
+            <select id="form-project" class="form-input" style="background-color: var(--bg-primary);">
+              <option value="residential">High-End Residential Villa</option>
+              <option value="commercial">Bespoke Commercial Curation</option>
+              <option value="styling">Furniture & Styling Curation</option>
+              <option value="other">Bespoke Request</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="form-location" class="form-label">Project Location</label>
+            <input type="text" id="form-location" class="form-input" placeholder="e.g. Soho, London">
+          </div>
+
+          <div class="form-group">
+            <label for="form-message" class="form-label">Tell us about your space goals *</label>
+            <textarea id="form-message" class="form-input" placeholder="Please describe the architectural bounds, styling expectations, and timeline..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="btn-submit-inquiry" style="width: 100%; justify-content: center;">
+            Submit Space Inquiry
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Map Section -->
+  <section class="map-section" id="contact-map-section">
+    <div class="map-placeholder">
+      <div class="map-icon">&#x1F4CD;</div>
+      <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--text-primary);">AURA LUXE MILAN ATELIER</h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; max-width: 350px;">Via Montenapoleone 14, 20121 Milano, Italy</p>
+      <p style="color: var(--accent-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; margin-top: 1rem; cursor: pointer; border-bottom: 1px solid var(--accent-gold); padding-bottom: 2px;">
+        Open in Google Maps
+      </p>
+      <!-- Minimalist Dark blueprint graphic design representation inside mapping container -->
+      <div style="position: absolute; width: 150%; height: 150%; border: 1px dashed rgba(197, 168, 128, 0.1); border-radius: 50%; pointer-events: none; z-index: -1;"></div>
+      <div style="position: absolute; width: 80%; height: 80%; border: 1px dashed rgba(197, 168, 128, 0.05); border-radius: 50%; pointer-events: none; z-index: -1;"></div>
+    </div>
+  </section>
+
+  <!-- Sophisticated Footer -->
+  <footer id="site-footer">
+    <div class="footer-container">
+      <div class="footer-column footer-about">
+        <a href="index.html" class="logo">
+          AURA LUXE
+          <span>Interiors</span>
+        </a>
+        <p>Composing timeless luxury architectural spaces designed with quiet restraint.</p>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Studio Locations</h4>
+        <ul class="footer-links">
+          <li><a href="#" style="cursor: default; pointer-events: none;">Milan — Via Montenapoleone 14</a></li>
+          <li><a href="#" style="cursor: default; pointer-events: none;">London — Mayfair Mews 4B</a></li>
+          <li><a href="#" style="cursor: default; pointer-events: none;">New York — Soho Broadway 210</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Connect</h4>
+        <div class="footer-contact-item">Inquiries: studio@auraluxe.com</div>
+        <div class="footer-contact-item">Telephone: +39 02 8943 2810</div>
+        <div class="social-links" style="margin-top: 1.5rem;">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aura Luxe Interiors. All rights reserved.</p>
+      <p style="opacity: 0.5;">Crafted for Architectural Discretion</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Luxe Interiors | Bespoke Luxury Interior Design Studio</title>
+  <meta name="description" content="Aura Luxe Interiors is an award-winning high-end interior design studio specializing in luxury minimalism, warm neutral curation, and bespoke residential spaces.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Premium Sticky Header -->
+  <header id="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        AURA LUXE
+        <span>Interiors</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-menu" id="header-nav-menu">
+          <li><a href="index.html" class="nav-link" id="nav-home">Home</a></li>
+          <li><a href="about.html" class="nav-link" id="nav-about">About Us</a></li>
+          <li><a href="contact.html" class="nav-link" id="nav-contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      
+      <button class="hamburger" id="nav-hamburger-toggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Luxurious Cinematic Hero Section -->
+  <section class="hero" id="home-hero" style="background-image: url('images/hero_space.png');">
+    <div class="hero-content">
+      <span class="section-tag" style="opacity: 0.9;">Bespoke Spatial Curation</span>
+      <h1 class="hero-title" id="main-hero-heading">
+        Simplicity is the <span>ultimate</span> luxury.
+      </h1>
+      <p class="hero-desc">
+        We compose timeless, luxury architectural spaces that harmonize form, natural materials, and quiet restraint. Designed for modern living, curated for longevity.
+      </p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary" id="btn-hero-cta">Book Consultation</a>
+        <a href="about.html" class="btn btn-outline" id="btn-hero-secondary">Our Philosophy</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services Section -->
+  <section id="services">
+    <div class="section-header">
+      <span class="section-tag">Our Expertise</span>
+      <h2 class="section-title" id="services-main-title">Crafting architectural narratives for modern spaces</h2>
+    </div>
+    
+    <div class="services-grid" id="services-cards-container">
+      <!-- Service 1 -->
+      <div class="service-card" id="service-residential">
+        <div class="service-number">01</div>
+        <h3 class="service-title">Residential Architecture</h3>
+        <p class="service-desc">
+          Bespoke spatial design for high-end residences, custom villas, and penthouses. We balance structural integrity with warm minimal aesthetics to create highly-curated private sanctuaries.
+        </p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card" id="service-commercial">
+        <div class="service-number">02</div>
+        <h3 class="service-title">Concept & Styling</h3>
+        <p class="service-desc">
+          Comprehensive spatial programming, materiality selection, and customized lighting coordination. We detail every element from initial sketch to final physical realization.
+        </p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card" id="service-bespoke">
+        <div class="service-number">03</div>
+        <h3 class="service-title">Art & Asset Curation</h3>
+        <p class="service-desc">
+          Exclusive sourcing of bespoke furnishings, textures, and gallery-level art pieces. We source globally from artisan craftsmen to ensure absolute individuality in your home.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Gallery / Selected Works -->
+  <section id="portfolio" style="border-top: 1px solid var(--border-color); padding-top: 8rem;">
+    <div class="section-header">
+      <span class="section-tag">Featured Works</span>
+      <h2 class="section-title">Selected spaces designed with quiet restraint</h2>
+    </div>
+    
+    <div class="gallery-grid" id="portfolio-gallery-grid">
+      <!-- Item 1: Large -->
+      <div class="gallery-item col-8" id="gallery-penthouse">
+        <div class="gallery-img-container">
+          <div class="gallery-img-placeholder" style="background-image: url('images/hero_space.png');">
+            <!-- Fallback SVG styled overlay if image hasn't loaded yet -->
+            <div class="gallery-img-overlay-design">
+              <h3>Living Sanctuary</h3>
+              <p>Belgravia Penthouse, London</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2: Small -->
+      <div class="gallery-item col-4" id="gallery-kitchen">
+        <div class="gallery-img-container">
+          <div class="gallery-img-placeholder" style="background-image: url('images/about_space.png');">
+            <div class="gallery-img-overlay-design">
+              <h3>Culinary Curation</h3>
+              <p>Oakwood Villa, Munich</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3: Equal Grid -->
+      <div class="gallery-item col-6" id="gallery-bedroom">
+        <div class="gallery-img-container">
+          <div class="gallery-img-placeholder" style="background-image: url('images/hero_space.png');">
+            <div class="gallery-img-overlay-design">
+              <h3>The Master Suite</h3>
+              <p>Coastline Residence, Malibu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4: Equal Grid -->
+      <div class="gallery-item col-6" id="gallery-workspace">
+        <div class="gallery-img-container">
+          <div class="gallery-img-placeholder" style="background-image: url('images/about_space.png');">
+            <div class="gallery-img-overlay-design">
+              <h3>Atelier Workstation</h3>
+              <p>Creative Studio, Milan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase CTA Banner -->
+  <section class="showcase-banner" id="home-cta-banner">
+    <div class="showcase-container">
+      <div class="showcase-left">
+        <span class="section-tag">Begin Your Journey</span>
+        <h2 class="showcase-title">Have a space that deserves bespoke spatial vision?</h2>
+        <p style="color: var(--text-secondary); font-weight: 300;">Let's curate a sanctuary tailored precisely to your life requirements.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary" id="btn-showcase-cta">Book Consultation</a>
+    </div>
+  </section>
+
+  <!-- Sophisticated Footer -->
+  <footer id="site-footer">
+    <div class="footer-container">
+      <div class="footer-column footer-about">
+        <a href="index.html" class="logo">
+          AURA LUXE
+          <span>Interiors</span>
+        </a>
+        <p>Composing timeless luxury architectural spaces designed with quiet restraint.</p>
+      </div>
+      
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Studio Locations</h4>
+        <ul class="footer-links">
+          <li><a href="#" style="cursor: default; pointer-events: none;">Milan — Via Montenapoleone 14</a></li>
+          <li><a href="#" style="cursor: default; pointer-events: none;">London — Mayfair Mews 4B</a></li>
+          <li><a href="#" style="cursor: default; pointer-events: none;">New York — Soho Broadway 210</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Connect</h4>
+        <div class="footer-contact-item">Inquiries: studio@auraluxe.com</div>
+        <div class="footer-contact-item">Telephone: +39 02 8943 2810</div>
+        <div class="social-links" style="margin-top: 1.5rem;">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aura Luxe Interiors. All rights reserved.</p>
+      <p style="opacity: 0.5;">Crafted for Architectural Discretion</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
